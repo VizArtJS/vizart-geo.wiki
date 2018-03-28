@@ -3,10 +3,10 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Choropleth } from 'vizart-geo';
+import { choropleth } from 'vizart-geo';
 import 'vizart-geo/dist/vizart-geo.css';
 
-let chart = Choropleth('#chart', {
+const chart = choropleth('#chart', {
 	data: {
 		x: { name: 'states', type: 'string', accessor: 'name'} ,
 		y: [ { name: 'sales', type: 'number', accessor: 'sales'} ],
@@ -37,6 +37,7 @@ const DefaultOptions = {
     scheme: MetroCold5,
     type: Globals.ColorType.GRADIENT,
   },
+  geojson: {...} // us by default
   map: {
     tileLayer: ,
     layerOptions: {
