@@ -1,3 +1,4 @@
+# API Documentation
 [Choropleth](./choropleth)
 
 # Upgrading to V2
